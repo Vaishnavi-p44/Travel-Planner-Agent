@@ -1,0 +1,10 @@
+flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+requests==2.32.3
+gunicorn==22.0.0
+Werkzeug==3.0.4
+# ibm-watsonx-ai requires Python <=3.12. For Python 3.13+, the app
+# uses the IBM IAM + REST API directly (built into app.py automatically).
+# Uncomment the line below only if you are on Python 3.9 – 3.12:
+# ibm-watsonx-ai==1.1.2
